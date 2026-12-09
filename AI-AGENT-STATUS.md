@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 3 source file(s), ~736 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** virsh: libvirt domain XML parser + virsh output parsers (2026-12-09)
+- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
