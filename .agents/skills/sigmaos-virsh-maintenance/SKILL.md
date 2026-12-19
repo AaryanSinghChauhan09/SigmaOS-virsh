@@ -1,6 +1,6 @@
 ---
 name: sigmaos-virsh-maintenance
-description: Maintain SigmaOS-virsh (system): virsh component
+description: "Maintain SigmaOS-virsh (system): virsh component"
 ---
 
 # SigmaOS-virsh Maintenance & Parity Skill
