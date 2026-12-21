@@ -7,7 +7,7 @@ description = "virsh multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-virsh"]
 depends_on = []
 
 [maturity]
