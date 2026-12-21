@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** virsh component
+- **Description:** virsh multicall CLI - backend dispatch over system tools
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-virsh` · Version `0.1.0` · Kind `virtualization` · Category `Virtualization`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

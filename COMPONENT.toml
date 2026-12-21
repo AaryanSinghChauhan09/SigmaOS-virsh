@@ -3,7 +3,7 @@ name = "SigmaOS-virsh"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "virsh component"
+description = "virsh multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
