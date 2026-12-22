@@ -4,7 +4,7 @@ virsh component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-virsh`
 - **Maturity:** Implemented
 - **Language:** rust
 
