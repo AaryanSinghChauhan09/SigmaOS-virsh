@@ -3,7 +3,7 @@ name = "SigmaOS-virsh"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS virsh component - virtualization"
+description = "virsh multicall CLI - backend dispatch over system tools"
 
 [lib]
 name = "virsh"
